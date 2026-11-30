@@ -1,26 +1,26 @@
 {
- "opdateret": "2026-11-29T23:09:58+00:00",
+ "opdateret": "2026-11-30T19:21:38+00:00",
  "uge": {
-  "fra": "2026-11-23",
-  "til": "2026-11-29",
-  "foer_fra": "2026-11-16",
-  "foer_til": "2026-11-22",
+  "fra": "2026-11-24",
+  "til": "2026-11-30",
+  "foer_fra": "2026-11-17",
+  "foer_til": "2026-11-23",
   "antal": 50,
-  "foer": 73,
+  "foer": 63,
   "bydele": {
    "flest": [
     {
      "navn": "Randers SV",
      "antal": 5,
-     "foer": 3,
-     "forskel": 2,
+     "foer": 2,
+     "forskel": 3,
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Højbjerg",
-     "antal": 5,
-     "foer": 7,
-     "forskel": -2,
+     "navn": "Risskov",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -31,17 +31,24 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Risskov",
+     "navn": "Højbjerg",
      "antal": 4,
-     "foer": 3,
-     "forskel": 1,
+     "foer": 5,
+     "forskel": -1,
      "kreds": "Østjyllands Politi"
     },
     {
      "navn": "Randers NV",
-     "antal": 3,
-     "foer": 5,
+     "antal": 4,
+     "foer": 6,
      "forskel": -2,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Lystrup",
+     "antal": 3,
+     "foer": 0,
+     "forskel": 3,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -53,13 +60,6 @@
     },
     {
      "navn": "Grenaa",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Lystrup",
      "antal": 2,
      "foer": 0,
      "forskel": 2,
@@ -84,8 +84,22 @@
     {
      "navn": "Randers SV",
      "antal": 5,
-     "foer": 3,
-     "forskel": 2,
+     "foer": 2,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Risskov",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Lystrup",
+     "antal": 3,
+     "foer": 0,
+     "forskel": 3,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -97,13 +111,6 @@
     },
     {
      "navn": "Grenaa",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Lystrup",
      "antal": 2,
      "foer": 0,
      "forskel": 2,
@@ -125,13 +132,6 @@
     },
     {
      "navn": "Aarhus N",
-     "antal": 4,
-     "foer": 3,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Risskov",
      "antal": 4,
      "foer": 3,
      "forskel": 1,
@@ -151,8 +151,8 @@
     {
      "navn": "8940",
      "antal": 5,
-     "foer": 4,
-     "forskel": 1,
+     "foer": 3,
+     "forskel": 2,
      "kreds": "Østjyllands Politi",
      "byer": [
       "Randers SV",
@@ -161,35 +161,33 @@
      ]
     },
     {
-     "navn": "8270",
-     "antal": 5,
-     "foer": 8,
-     "forskel": -3,
+     "navn": "8240",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Højbjerg",
-      "Viby J"
+      "Risskov"
      ]
     },
     {
      "navn": "8200",
      "antal": 4,
-     "foer": 2,
-     "forskel": 2,
+     "foer": 3,
+     "forskel": 1,
      "kreds": "Østjyllands Politi",
      "byer": [
       "Aarhus N"
      ]
     },
     {
-     "navn": "8240",
-     "antal": 4,
-     "foer": 4,
-     "forskel": 0,
+     "navn": "8520",
+     "antal": 3,
+     "foer": 0,
+     "forskel": 3,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Risskov",
-      "Aarhus N"
+      "Lystrup"
      ]
     },
     {
@@ -205,6 +203,17 @@
      ]
     },
     {
+     "navn": "8270",
+     "antal": 3,
+     "foer": 7,
+     "forskel": -4,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Højbjerg",
+      "Viby J"
+     ]
+    },
+    {
      "navn": "4270",
      "antal": 2,
      "foer": 0,
@@ -242,75 +251,25 @@
      "kreds": "Østjyllands Politi",
      "byer": [
       "Grenaa"
-     ]
-    },
-    {
-     "navn": "8520",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Lystrup"
      ]
     }
    ],
    "stigning": [
     {
-     "navn": "8200",
+     "navn": "8240",
      "antal": 4,
-     "foer": 2,
-     "forskel": 2,
+     "foer": 1,
+     "forskel": 3,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Aarhus N"
-     ]
-    },
-    {
-     "navn": "4270",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Ulstrup"
-     ]
-    },
-    {
-     "navn": "8000",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Aarhus C"
-     ]
-    },
-    {
-     "navn": "8300",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Odder"
-     ]
-    },
-    {
-     "navn": "8500",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Grenaa"
+      "Risskov"
      ]
     },
     {
      "navn": "8520",
-     "antal": 2,
+     "antal": 3,
      "foer": 0,
-     "forskel": 2,
+     "forskel": 3,
      "kreds": "Østjyllands Politi",
      "byer": [
       "Lystrup"
@@ -319,13 +278,63 @@
     {
      "navn": "8940",
      "antal": 5,
-     "foer": 4,
-     "forskel": 1,
+     "foer": 3,
+     "forskel": 2,
      "kreds": "Østjyllands Politi",
      "byer": [
       "Randers SV",
       "Randers SØ",
       "Randers NV"
+     ]
+    },
+    {
+     "navn": "4270",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Ulstrup"
+     ]
+    },
+    {
+     "navn": "8000",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Aarhus C"
+     ]
+    },
+    {
+     "navn": "8300",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Odder"
+     ]
+    },
+    {
+     "navn": "8500",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Grenaa"
+     ]
+    },
+    {
+     "navn": "8200",
+     "antal": 4,
+     "foer": 3,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Aarhus N"
      ]
     },
     {
@@ -397,7 +406,21 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Elverumvej, Aarhus N",
+     "navn": "Besservej, Risskov",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Egegårdsvej, Randers NV",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Ellebæk Parkvej, Lystrup",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
@@ -405,20 +428,6 @@
     },
     {
      "navn": "Fagotvej, Randers SV",
-     "antal": 1,
-     "foer": 0,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Ferskenvej, Randers NV",
-     "antal": 1,
-     "foer": 0,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Forten, Ulstrup",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
