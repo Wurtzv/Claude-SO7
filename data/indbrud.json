@@ -1,7 +1,85 @@
 {
- "opdateret": "2026-12-02T02:42:28+00:00",
- "antal": 4933,
+ "opdateret": "2026-12-03T07:31:16+00:00",
+ "antal": 4936,
  "indbrud": [
+  {
+   "id": "ee6456ab4eca",
+   "vej": "Sommerlyst",
+   "by": "Grenaa",
+   "omraade": "Grenaa",
+   "type": "privat",
+   "gerningstid": "1/12",
+   "tid_fra": "2026-12-01",
+   "tid_til": null,
+   "rapportdato": "2026-12-02",
+   "kilde_url": "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-december-2026/2026/12/02",
+   "politikreds": "Østjyllands Politi",
+   "kilder": [
+    {
+     "url": "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-december-2026/2026/12/02",
+     "titel": "Østjyllands Politi: uddrag af døgnrapporten 2. december 2026",
+     "rapportdato": "2026-12-02",
+     "udgiver": "politi.dk"
+    }
+   ],
+   "lat": 56.389697,
+   "lon": 10.890242,
+   "praecision": "vej",
+   "geokilde": "nominatim",
+   "postnr": "8500"
+  },
+  {
+   "id": "c4d98985ae09",
+   "vej": "Møddebro Parkvej",
+   "by": "Solbjerg",
+   "omraade": "Aarhus",
+   "type": "privat",
+   "gerningstid": "1/12",
+   "tid_fra": "2026-12-01",
+   "tid_til": null,
+   "rapportdato": "2026-12-02",
+   "kilde_url": "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-december-2026/2026/12/02",
+   "politikreds": "Østjyllands Politi",
+   "kilder": [
+    {
+     "url": "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-december-2026/2026/12/02",
+     "titel": "Østjyllands Politi: uddrag af døgnrapporten 2. december 2026",
+     "rapportdato": "2026-12-02",
+     "udgiver": "politi.dk"
+    }
+   ],
+   "lat": 56.039113,
+   "lon": 10.097026,
+   "praecision": "vej",
+   "geokilde": "nominatim",
+   "postnr": "8355"
+  },
+  {
+   "id": "0123abf059c4",
+   "vej": "Balagervej",
+   "by": "Viby J",
+   "omraade": "Aarhus",
+   "type": "erhverv",
+   "gerningstid": "1/12",
+   "tid_fra": "2026-12-01",
+   "tid_til": null,
+   "rapportdato": "2026-12-02",
+   "kilde_url": "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-december-2026/2026/12/02",
+   "politikreds": "Østjyllands Politi",
+   "kilder": [
+    {
+     "url": "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-december-2026/2026/12/02",
+     "titel": "Østjyllands Politi: uddrag af døgnrapporten 2. december 2026",
+     "rapportdato": "2026-12-02",
+     "udgiver": "politi.dk"
+    }
+   ],
+   "lat": 56.126486,
+   "lon": 10.175946,
+   "praecision": "vej",
+   "geokilde": "nominatim",
+   "postnr": "8270"
+  },
   {
    "id": "ceff41b7cb47",
    "vej": "Mispelvej",
@@ -3648,7 +3726,7 @@
    "postnr": "8240"
   },
   {
-   "id": "b6b028e5daa1",
+   "id": "dffa8a12e665",
    "vej": "Søskrænten",
    "by": "Viby J",
    "omraade": "Aarhus",
@@ -3700,7 +3778,7 @@
    "postnr": "8240"
   },
   {
-   "id": "dffa8a12e665",
+   "id": "b6b028e5daa1",
    "vej": "Søskrænten",
    "by": "Viby J",
    "omraade": "Aarhus",
@@ -5042,33 +5120,6 @@
    "by": "Aalborg",
    "omraade": "Aalborg",
    "type": "privat",
-   "gerningstid": "Lørdag morgen 7/11",
-   "tid_fra": "2026-11-07",
-   "tid_til": null,
-   "rapportdato": "2026-11-10",
-   "kilde_url": "https://politi.dk/nordjyllands-politi/doegnrapporter/dr101126/2026/11/10",
-   "politikreds": "Nordjyllands Politi",
-   "kilder": [
-    {
-     "url": "https://politi.dk/nordjyllands-politi/doegnrapporter/dr101126/2026/11/10",
-     "titel": "Nordjyllands Politi: uddrag af politirapporterne 7. – 10. november",
-     "rapportdato": "2026-11-10",
-     "udgiver": "politi.dk"
-    }
-   ],
-   "beskrivelse": "Der blev lørdag morgen anmeldt et indbrud i Aalborg. Gerningspersonerne var kommet ind gennem et opbrudt vindue, og havde gennemrodet skuffer og skabe. De kom afsted med et mindre kontantbeløb, designer tasker samt smykker.",
-   "lat": 57.046263,
-   "lon": 9.921526,
-   "praecision": "by",
-   "geokilde": "nominatim",
-   "postnr": "9000"
-  },
-  {
-   "id": "86ef5b01c399",
-   "vej": "",
-   "by": "Aalborg",
-   "omraade": "Aalborg",
-   "type": "privat",
    "gerningstid": "Lørdag eftermiddag 7/11",
    "tid_fra": "2026-11-07",
    "tid_til": null,
@@ -5084,6 +5135,33 @@
     }
    ],
    "beskrivelse": "Der blev lørdag eftermiddag anmeldt et indbrud i Aalborg. Gerningspersonerne var kommet ind gennem opbrudt terrassedør. De kom afsted med diverse smykker og en PlayStation 5.",
+   "lat": 57.046263,
+   "lon": 9.921526,
+   "praecision": "by",
+   "geokilde": "nominatim",
+   "postnr": "9000"
+  },
+  {
+   "id": "86ef5b01c399",
+   "vej": "",
+   "by": "Aalborg",
+   "omraade": "Aalborg",
+   "type": "privat",
+   "gerningstid": "Lørdag morgen 7/11",
+   "tid_fra": "2026-11-07",
+   "tid_til": null,
+   "rapportdato": "2026-11-10",
+   "kilde_url": "https://politi.dk/nordjyllands-politi/doegnrapporter/dr101126/2026/11/10",
+   "politikreds": "Nordjyllands Politi",
+   "kilder": [
+    {
+     "url": "https://politi.dk/nordjyllands-politi/doegnrapporter/dr101126/2026/11/10",
+     "titel": "Nordjyllands Politi: uddrag af politirapporterne 7. – 10. november",
+     "rapportdato": "2026-11-10",
+     "udgiver": "politi.dk"
+    }
+   ],
+   "beskrivelse": "Der blev lørdag morgen anmeldt et indbrud i Aalborg. Gerningspersonerne var kommet ind gennem et opbrudt vindue, og havde gennemrodet skuffer og skabe. De kom afsted med et mindre kontantbeløb, designer tasker samt smykker.",
    "lat": 57.046263,
    "lon": 9.921526,
    "praecision": "by",
@@ -11520,7 +11598,7 @@
    "postnr": "8240"
   },
   {
-   "id": "fa4c9591cc05",
+   "id": "a7e066306e47",
    "vej": "Bredkær parkvej",
    "by": "Egå",
    "omraade": "Aarhus",
@@ -11624,7 +11702,7 @@
    "postnr": "8250"
   },
   {
-   "id": "a7e066306e47",
+   "id": "fa4c9591cc05",
    "vej": "Bredkær Parkvej",
    "by": "Egå",
    "omraade": "Aarhus",
@@ -12165,7 +12243,7 @@
    "postnr": "8270"
   },
   {
-   "id": "174c6e8beebf",
+   "id": "1d4b08aa9caf",
    "vej": "Montanagade",
    "by": "Aarhus C",
    "omraade": "Aarhus",
@@ -12191,7 +12269,7 @@
    "postnr": "8000"
   },
   {
-   "id": "1d4b08aa9caf",
+   "id": "174c6e8beebf",
    "vej": "Montanagade",
    "by": "Aarhus C",
    "omraade": "Aarhus",
@@ -14707,7 +14785,7 @@
    "postnr": "8462"
   },
   {
-   "id": "2e74fb3e9f82",
+   "id": "a36bc10e1bf0",
    "vej": "Ketting Parkvej",
    "by": "Harlev J",
    "omraade": "Aarhus",
@@ -14733,7 +14811,7 @@
    "postnr": "8462"
   },
   {
-   "id": "a36bc10e1bf0",
+   "id": "2e74fb3e9f82",
    "vej": "Ketting Parkvej",
    "by": "Harlev J",
    "omraade": "Aarhus",
@@ -14993,7 +15071,7 @@
    "postnr": "8270"
   },
   {
-   "id": "77c06dc48d96",
+   "id": "f3ef8220f57b",
    "vej": "Børupvej",
    "by": "Tranbjerg J",
    "omraade": "Aarhus",
@@ -15019,7 +15097,7 @@
    "postnr": "8310"
   },
   {
-   "id": "f3ef8220f57b",
+   "id": "77c06dc48d96",
    "vej": "Børupvej",
    "by": "Tranbjerg J",
    "omraade": "Aarhus",
@@ -21270,7 +21348,7 @@
    "postnr": "8543"
   },
   {
-   "id": "749f8334564c",
+   "id": "614da2cf26fd",
    "vej": "Tendrup Møllevej",
    "by": "Hornslet",
    "omraade": "Hornslet",
@@ -21296,7 +21374,7 @@
    "postnr": "8543"
   },
   {
-   "id": "614da2cf26fd",
+   "id": "749f8334564c",
    "vej": "Tendrup Møllevej",
    "by": "Hornslet",
    "omraade": "Hornslet",
@@ -30860,7 +30938,7 @@
    "postnr": "8240"
   },
   {
-   "id": "55f7412a6965",
+   "id": "8768692d3f6d",
    "vej": "Langager",
    "by": "Hornslet",
    "omraade": "Hornslet",
@@ -30886,7 +30964,7 @@
    "postnr": "8543"
   },
   {
-   "id": "8768692d3f6d",
+   "id": "55f7412a6965",
    "vej": "Langager",
    "by": "Hornslet",
    "omraade": "Hornslet",
@@ -35202,7 +35280,7 @@
    "postnr": "8000"
   },
   {
-   "id": "9b4c14d79448",
+   "id": "bbde6b91d6cc",
    "vej": "Råhøjparken",
    "by": "Viby J",
    "omraade": "Aarhus",
@@ -35228,7 +35306,7 @@
    "postnr": "8220"
   },
   {
-   "id": "bbde6b91d6cc",
+   "id": "9b4c14d79448",
    "vej": "Råhøjparken",
    "by": "Viby J",
    "omraade": "Aarhus",
@@ -35436,7 +35514,7 @@
    "postnr": "8381"
   },
   {
-   "id": "ebac038625bd",
+   "id": "5481e0a9b7f6",
    "vej": "Højbovej",
    "by": "Højbjerg",
    "omraade": "Aarhus",
@@ -35462,7 +35540,7 @@
    "postnr": "8270"
   },
   {
-   "id": "5481e0a9b7f6",
+   "id": "ebac038625bd",
    "vej": "Højbovej",
    "by": "Højbjerg",
    "omraade": "Aarhus",
@@ -39829,7 +39907,7 @@
    "postnr": "8361"
   },
   {
-   "id": "cf61db8b47da",
+   "id": "b86beeb47547",
    "vej": "Porskær",
    "by": "Brabrand",
    "omraade": "Aarhus",
@@ -39907,7 +39985,7 @@
    "postnr": "8000"
   },
   {
-   "id": "b86beeb47547",
+   "id": "cf61db8b47da",
    "vej": "Porskær",
    "by": "Brabrand",
    "omraade": "Aarhus",
@@ -48790,7 +48868,7 @@
    "postnr": "8361"
   },
   {
-   "id": "c0dc54958728",
+   "id": "c92aa1d4a3cf",
    "vej": "Teglhøjen",
    "by": "Hinnerup",
    "omraade": "Hinnerup",
@@ -48842,7 +48920,7 @@
    "postnr": "8900"
   },
   {
-   "id": "69f1f20fa203",
+   "id": "c0dc54958728",
    "vej": "Teglhøjen",
    "by": "Hinnerup",
    "omraade": "Hinnerup",
@@ -48868,7 +48946,7 @@
    "postnr": "8382"
   },
   {
-   "id": "c92aa1d4a3cf",
+   "id": "69f1f20fa203",
    "vej": "Teglhøjen",
    "by": "Hinnerup",
    "omraade": "Hinnerup",
@@ -50501,7 +50579,7 @@
    "postnr": "8361"
   },
   {
-   "id": "a3a79061f2e1",
+   "id": "8f6aee6d70ef",
    "vej": "Ørvadsvej",
    "by": "Årslev",
    "omraade": "Årslev",
@@ -50527,7 +50605,7 @@
    "postnr": "5792"
   },
   {
-   "id": "8f6aee6d70ef",
+   "id": "a3a79061f2e1",
    "vej": "Ørvadsvej",
    "by": "Årslev",
    "omraade": "Årslev",
@@ -59996,7 +60074,7 @@
    "postnr": "8300"
   },
   {
-   "id": "b831de450140",
+   "id": "0ee5f31863dc",
    "vej": "Laskedalen",
    "by": "Brabrand",
    "omraade": "Aarhus",
@@ -60022,7 +60100,7 @@
    "postnr": "8220"
   },
   {
-   "id": "0ee5f31863dc",
+   "id": "b831de450140",
    "vej": "Laskedalen",
    "by": "Brabrand",
    "omraade": "Aarhus",
@@ -79332,9 +79410,9 @@
    "by": "Randers NV",
    "omraade": "Randers",
    "type": "privat",
-   "gerningstid": "19/7 kl. 06.00 – 11.37",
+   "gerningstid": "19/7 kl. 06.00 – 12.00",
    "tid_fra": "2024-07-19T06:00",
-   "tid_til": "2024-07-19T11:37",
+   "tid_til": "2024-07-19T12:00",
    "rapportdato": "2024-07-20",
    "kilde_url": "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-20-juli-2024/2024/07/20",
    "politikreds": "Østjyllands Politi",
@@ -79358,9 +79436,9 @@
    "by": "Randers NV",
    "omraade": "Randers",
    "type": "privat",
-   "gerningstid": "19/7 kl. 06.00 – 12.00",
+   "gerningstid": "19/7 kl. 06.00 – 11.37",
    "tid_fra": "2024-07-19T06:00",
-   "tid_til": "2024-07-19T12:00",
+   "tid_til": "2024-07-19T11:37",
    "rapportdato": "2024-07-20",
    "kilde_url": "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-20-juli-2024/2024/07/20",
    "politikreds": "Østjyllands Politi",
@@ -89227,7 +89305,7 @@
    "postnr": "8250"
   },
   {
-   "id": "e6767e598970",
+   "id": "09649c6bed74",
    "vej": "I.P. Jacobsens Vej",
    "by": "Åbyhøj",
    "omraade": "Aarhus",
@@ -89253,7 +89331,7 @@
    "postnr": "8230"
   },
   {
-   "id": "09649c6bed74",
+   "id": "e6767e598970",
    "vej": "I.P. Jacobsens Vej",
    "by": "Åbyhøj",
    "omraade": "Aarhus",
@@ -92347,7 +92425,7 @@
    "postnr": "8920"
   },
   {
-   "id": "3ba4ba443b11",
+   "id": "11d4aef5494a",
    "vej": "Bakkevej",
    "by": "Randers SØ",
    "omraade": "Randers",
@@ -92373,7 +92451,7 @@
    "postnr": "8920"
   },
   {
-   "id": "11d4aef5494a",
+   "id": "3ba4ba443b11",
    "vej": "Bakkevej",
    "by": "Randers SØ",
    "omraade": "Randers",
@@ -98899,7 +98977,7 @@
    "postnr": "8963"
   },
   {
-   "id": "c79b4f03647b",
+   "id": "aeb2297eecb0",
    "vej": "Elleparken",
    "by": "Lystrup",
    "omraade": "Aarhus",
@@ -98925,7 +99003,7 @@
    "postnr": "8520"
   },
   {
-   "id": "aeb2297eecb0",
+   "id": "c79b4f03647b",
    "vej": "Elleparken",
    "by": "Lystrup",
    "omraade": "Aarhus",
@@ -109244,7 +109322,7 @@
    "postnr": "8230"
   },
   {
-   "id": "44f205f7e0a9",
+   "id": "d0789c6087d4",
    "vej": "Sjællandsgade",
    "by": "Aarhus C",
    "omraade": "Aarhus",
@@ -109322,7 +109400,7 @@
    "postnr": "8000"
   },
   {
-   "id": "23ba731e356c",
+   "id": "44f205f7e0a9",
    "vej": "Sjællandsgade",
    "by": "Aarhus C",
    "omraade": "Aarhus",
@@ -109374,7 +109452,7 @@
    "postnr": "8260"
   },
   {
-   "id": "d0789c6087d4",
+   "id": "23ba731e356c",
    "vej": "Sjællandsgade",
    "by": "Aarhus C",
    "omraade": "Aarhus",
@@ -118561,7 +118639,7 @@
    "postnr": "8000"
   },
   {
-   "id": "e2d454ce2ad7",
+   "id": "caae2d75f938",
    "vej": "Børupvej",
    "by": "Tranbjerg J",
    "omraade": "Aarhus",
@@ -118587,7 +118665,7 @@
    "postnr": "8310"
   },
   {
-   "id": "caae2d75f938",
+   "id": "e2d454ce2ad7",
    "vej": "Børupvej",
    "by": "Tranbjerg J",
    "omraade": "Aarhus",
@@ -125796,7 +125874,7 @@
    "postnr": "8000"
   },
   {
-   "id": "17baa343bdaf",
+   "id": "1bb0d1231ec1",
    "vej": "G. C. Amdrups Vej",
    "by": "Aarhus N",
    "omraade": "Aarhus",
@@ -125822,7 +125900,7 @@
    "postnr": "8000"
   },
   {
-   "id": "1bb0d1231ec1",
+   "id": "17baa343bdaf",
    "vej": "G. C. Amdrups Vej",
    "by": "Aarhus N",
    "omraade": "Aarhus",
@@ -128887,6 +128965,7 @@
   "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-august-2024/2024/08/02": "2024-08-02",
   "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-august-2026/2026/08/02": "2026-08-02",
   "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-december-2024/2024/12/02": "2024-12-02",
+  "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-december-2026/2026/12/02": "2026-12-02",
   "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-februar-2024/2024/02/02": "2024-02-02",
   "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-januar-2025/2025/01/02": "2025-01-02",
   "https://politi.dk/oestjyllands-politi/doegnrapporter/oestjyllands-politi-uddrag-af-doegnrapporten-2-januar-2026/2026/01/02": "2026-01-02",
@@ -129662,8 +129741,19 @@
   "https://via.ritzau.dk/pressemeddelelse/15321439/sonderjyske-motorvej-e45-faerdselsuheld-vhaderslev?publisherId=90686&lang=da": "2026-11-30",
   "https://via.ritzau.dk/pressemeddelelse/15321489/sonderjyske-motorvej-e45-faerdselsuheld-vhaderslev?publisherId=90686&lang=da": "2026-11-30",
   "https://via.ritzau.dk/pressemeddelelse/15322353/grundlovsforhor-1100-retten-i-sonderborg?publisherId=90686&lang=da": "2026-12-01",
+  "https://via.ritzau.dk/pressemeddelelse/15322774/aendret-abningstid-torsdag-i-tonder?publisherId=90686&lang=da": "2026-12-02",
   "https://via.ritzau.dk/pressemeddelelse/15323238/grundlovsforhor-1100-retten-i-sonderborg?publisherId=90686&lang=da": "2026-12-01",
   "https://via.ritzau.dk/pressemeddelelse/15324194/sonderjyske-motorvej-e45-spaerret-sydgaende-spor-vskovby?publisherId=90686&lang=da": "2026-12-01",
+  "https://via.ritzau.dk/pressemeddelelse/15324522/sonderjyske-motorvej-e45-spaerret-sydgaende-spor-vskovby?publisherId=90686&lang=da": "2026-12-02",
+  "https://via.ritzau.dk/pressemeddelelse/15324758/brand?publisherId=90721&lang=da": "2026-12-02",
+  "https://via.ritzau.dk/pressemeddelelse/15324956/brand?publisherId=90721&lang=da": "2026-12-02",
+  "https://via.ritzau.dk/pressemeddelelse/15324970/grundlovsforhor-1400-retten-i-sonderborg?publisherId=90686&lang=da": "2026-12-02",
+  "https://via.ritzau.dk/pressemeddelelse/15325242/har-du-haft-indbrud-i-hammel-omradet-politiet-soger-ejere-til-flere-formodede-tyvekoster?publisherId=90721&lang=da": "2026-12-02",
+  "https://via.ritzau.dk/pressemeddelelse/15325914/savner-du-denne-hund?publisherId=90687&lang=da": "2026-12-02",
+  "https://via.ritzau.dk/pressemeddelelse/15326348/vi-kontrollerede-varebiler-her-i-hojtiden-for-pakkeudbringning?publisherId=90686&lang=da": "2026-12-02",
+  "https://via.ritzau.dk/pressemeddelelse/15326399/vi-kontrollerede-varebiler-her-i-hojtiden-for-pakkeudbringning?publisherId=90686&lang=da": "2026-12-02",
+  "https://via.ritzau.dk/pressemeddelelse/15326583/grundlovsforhor-1400-retten-i-sonderborg?publisherId=90686&lang=da": "2026-12-02",
+  "https://via.ritzau.dk/pressemeddelelse/15326674/savner-du-denne-hund?publisherId=90687&lang=da": "2026-12-03",
   "https://via.ritzau.dk/release/15229519": "2026-10-17"
  }
 }
