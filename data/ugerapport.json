@@ -1,33 +1,26 @@
 {
- "opdateret": "2026-12-04T07:11:08+00:00",
+ "opdateret": "2026-12-04T19:09:36+00:00",
  "uge": {
-  "fra": "2026-11-27",
-  "til": "2026-12-03",
-  "foer_fra": "2026-11-20",
-  "foer_til": "2026-11-26",
-  "antal": 44,
-  "foer": 49,
+  "fra": "2026-11-28",
+  "til": "2026-12-04",
+  "foer_fra": "2026-11-21",
+  "foer_til": "2026-11-27",
+  "antal": 43,
+  "foer": 50,
   "bydele": {
    "flest": [
     {
      "navn": "Randers NV",
-     "antal": 6,
+     "antal": 5,
      "foer": 3,
-     "forskel": 3,
+     "forskel": 2,
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Risskov",
+     "navn": "Højbjerg",
      "antal": 3,
-     "foer": 2,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Aarhus N",
-     "antal": 3,
-     "foer": 4,
-     "forskel": -1,
+     "foer": 5,
+     "forskel": -2,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -38,18 +31,11 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Odder",
+     "navn": "Hjørring",
      "antal": 2,
      "foer": 0,
      "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Ulstrup",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
+     "kreds": "Nordjyllands Politi"
     },
     {
      "navn": "Lystrup",
@@ -59,33 +45,47 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Aalborg SØ",
-     "antal": 1,
-     "foer": 0,
+     "navn": "Skødstrup",
+     "antal": 2,
+     "foer": 1,
      "forskel": 1,
-     "kreds": "Nordjyllands Politi"
+     "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Brovst",
-     "antal": 1,
-     "foer": 0,
-     "forskel": 1,
-     "kreds": "Nordjyllands Politi"
+     "navn": "Risskov",
+     "antal": 2,
+     "foer": 3,
+     "forskel": -1,
+     "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Brønderslev",
+     "navn": "Aarhus N",
+     "antal": 2,
+     "foer": 5,
+     "forskel": -3,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Aarhus",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
-     "kreds": "Nordjyllands Politi"
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Brabrand",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
     }
    ],
    "stigning": [
     {
      "navn": "Randers NV",
-     "antal": 6,
+     "antal": 5,
      "foer": 3,
-     "forskel": 3,
+     "forskel": 2,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -96,28 +96,21 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Odder",
+     "navn": "Hjørring",
      "antal": 2,
      "foer": 0,
      "forskel": 2,
-     "kreds": "Østjyllands Politi"
+     "kreds": "Nordjyllands Politi"
     },
     {
-     "navn": "Ulstrup",
+     "navn": "Lystrup",
      "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Risskov",
-     "antal": 3,
-     "foer": 2,
+     "foer": 1,
      "forskel": 1,
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Lystrup",
+     "navn": "Skødstrup",
      "antal": 2,
      "foer": 1,
      "forskel": 1,
@@ -130,63 +123,34 @@
     {
      "navn": "8900",
      "antal": 3,
-     "foer": 0,
-     "forskel": 3,
+     "foer": 1,
+     "forskel": 2,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Randers NV"
-     ]
-    },
-    {
-     "navn": "8240",
-     "antal": 3,
-     "foer": 2,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Risskov"
-     ]
-    },
-    {
-     "navn": "9000",
-     "antal": 3,
-     "foer": 2,
-     "forskel": 1,
-     "kreds": "Nordjyllands Politi",
-     "byer": [
-      "Hasseris",
-      "Aalborg",
-      "Aalborg SØ"
+      "Randers NV",
+      "Randers C"
      ]
     },
     {
      "navn": "8200",
      "antal": 3,
-     "foer": 4,
-     "forskel": -1,
+     "foer": 5,
+     "forskel": -2,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Aarhus N"
+      "Aarhus N",
+      "Aarhus"
      ]
     },
     {
-     "navn": "4270",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
+     "navn": "8270",
+     "antal": 3,
+     "foer": 5,
+     "forskel": -2,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Ulstrup"
-     ]
-    },
-    {
-     "navn": "8300",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Odder"
+      "Højbjerg",
+      "Viby J"
      ]
     },
     {
@@ -200,6 +164,27 @@
      ]
     },
     {
+     "navn": "9800",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Nordjyllands Politi",
+     "byer": [
+      "Hjørring"
+     ]
+    },
+    {
+     "navn": "8260",
+     "antal": 2,
+     "foer": 1,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Højbjerg",
+      "Brabrand"
+     ]
+    },
+    {
      "navn": "8520",
      "antal": 2,
      "foer": 1,
@@ -210,25 +195,34 @@
      ]
     },
     {
+     "navn": "8541",
+     "antal": 2,
+     "foer": 1,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Skødstrup"
+     ]
+    },
+    {
+     "navn": "8240",
+     "antal": 2,
+     "foer": 3,
+     "forskel": -1,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Risskov"
+     ]
+    },
+    {
      "navn": "8920",
      "antal": 2,
-     "foer": 4,
-     "forskel": -2,
+     "foer": 3,
+     "forskel": -1,
      "kreds": "Østjyllands Politi",
      "byer": [
       "Randers NV",
       "Langå"
-     ]
-    },
-    {
-     "navn": "8940",
-     "antal": 2,
-     "foer": 4,
-     "forskel": -2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Randers SV",
-      "Randers NV"
      ]
     }
    ],
@@ -236,31 +230,12 @@
     {
      "navn": "8900",
      "antal": 3,
-     "foer": 0,
-     "forskel": 3,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Randers NV"
-     ]
-    },
-    {
-     "navn": "4270",
-     "antal": 2,
-     "foer": 0,
+     "foer": 1,
      "forskel": 2,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Ulstrup"
-     ]
-    },
-    {
-     "navn": "8300",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Odder"
+      "Randers NV",
+      "Randers C"
      ]
     },
     {
@@ -274,25 +249,24 @@
      ]
     },
     {
-     "navn": "8240",
-     "antal": 3,
-     "foer": 2,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi",
+     "navn": "9800",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Nordjyllands Politi",
      "byer": [
-      "Risskov"
+      "Hjørring"
      ]
     },
     {
-     "navn": "9000",
-     "antal": 3,
-     "foer": 2,
+     "navn": "8260",
+     "antal": 2,
+     "foer": 1,
      "forskel": 1,
-     "kreds": "Nordjyllands Politi",
+     "kreds": "Østjyllands Politi",
      "byer": [
-      "Hasseris",
-      "Aalborg",
-      "Aalborg SØ"
+      "Højbjerg",
+      "Brabrand"
      ]
     },
     {
@@ -304,18 +278,21 @@
      "byer": [
       "Lystrup"
      ]
+    },
+    {
+     "navn": "8541",
+     "antal": 2,
+     "foer": 1,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Skødstrup"
+     ]
     }
    ]
   },
   "veje": {
    "flest": [
-    {
-     "navn": "Banegårdsparken, Odder",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
     {
      "navn": "Balagervej, Viby J",
      "antal": 1,
@@ -331,6 +308,13 @@
      "kreds": "Østjyllands Politi"
     },
     {
+     "navn": "Bondehaven, Skødstrup",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
+    },
+    {
      "navn": "Egegårdsvej, Randers NV",
      "antal": 1,
      "foer": 0,
@@ -339,20 +323,6 @@
     },
     {
      "navn": "Ellebæk Parkvej, Lystrup",
-     "antal": 1,
-     "foer": 0,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Forten, Ulstrup",
-     "antal": 1,
-     "foer": 0,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Godfred Hansens Vej, Aarhus N",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
@@ -378,17 +348,23 @@
      "foer": 0,
      "forskel": 1,
      "kreds": "Østjyllands Politi"
-    }
-   ],
-   "stigning": [
+    },
     {
-     "navn": "Banegårdsparken, Odder",
-     "antal": 2,
+     "navn": "Hovedvejen, Hasselager",
+     "antal": 1,
      "foer": 0,
-     "forskel": 2,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Lucernevej, Randers NV",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
      "kreds": "Østjyllands Politi"
     }
-   ]
+   ],
+   "stigning": []
   }
  },
  "kredse": [
