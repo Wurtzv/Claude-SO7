@@ -1,12 +1,12 @@
 {
- "opdateret": "2026-12-09T21:09:43+00:00",
+ "opdateret": "2026-12-10T22:54:18+00:00",
  "uge": {
-  "fra": "2026-12-03",
-  "til": "2026-12-09",
-  "foer_fra": "2026-11-26",
-  "foer_til": "2026-12-02",
-  "antal": 60,
-  "foer": 46,
+  "fra": "2026-12-04",
+  "til": "2026-12-10",
+  "foer_fra": "2026-11-27",
+  "foer_til": "2026-12-03",
+  "antal": 61,
+  "foer": 44,
   "bydele": {
    "flest": [
     {
@@ -17,17 +17,24 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Højbjerg",
-     "antal": 5,
-     "foer": 0,
-     "forskel": 5,
+     "navn": "Aarhus N",
+     "antal": 6,
+     "foer": 3,
+     "forskel": 3,
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Aarhus N",
-     "antal": 5,
-     "foer": 3,
-     "forskel": 2,
+     "navn": "Højbjerg",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Randers SV",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -40,8 +47,8 @@
     {
      "navn": "Risskov",
      "antal": 4,
-     "foer": 4,
-     "forskel": 0,
+     "foer": 3,
+     "forskel": 1,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -59,24 +66,17 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Tilst",
-     "antal": 3,
-     "foer": 0,
-     "forskel": 3,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Randers SV",
-     "antal": 3,
-     "foer": 2,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
      "navn": "Randers NV",
      "antal": 3,
      "foer": 6,
      "forskel": -3,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Aarhus V",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
      "kreds": "Østjyllands Politi"
     }
    ],
@@ -89,10 +89,24 @@
      "kreds": "Østjyllands Politi"
     },
     {
+     "navn": "Aarhus N",
+     "antal": 6,
+     "foer": 3,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi"
+    },
+    {
      "navn": "Højbjerg",
-     "antal": 5,
-     "foer": 0,
-     "forskel": 5,
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Randers SV",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -117,16 +131,9 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Tilst",
-     "antal": 3,
+     "navn": "Aarhus V",
+     "antal": 2,
      "foer": 0,
-     "forskel": 3,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Aarhus N",
-     "antal": 5,
-     "foer": 3,
      "forskel": 2,
      "kreds": "Østjyllands Politi"
     },
@@ -138,10 +145,10 @@
      "kreds": "Nordjyllands Politi"
     },
     {
-     "navn": "Randers SV",
-     "antal": 3,
-     "foer": 2,
-     "forskel": 1,
+     "navn": "Langå",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
      "kreds": "Østjyllands Politi"
     }
    ]
@@ -161,8 +168,8 @@
     {
      "navn": "8240",
      "antal": 6,
-     "foer": 4,
-     "forskel": 2,
+     "foer": 3,
+     "forskel": 3,
      "kreds": "Østjyllands Politi",
      "byer": [
       "Risskov",
@@ -170,21 +177,10 @@
      ]
     },
     {
-     "navn": "8270",
-     "antal": 4,
-     "foer": 1,
-     "forskel": 3,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Højbjerg",
-      "Viby J"
-     ]
-    },
-    {
      "navn": "8200",
-     "antal": 4,
+     "antal": 5,
      "foer": 3,
-     "forskel": 1,
+     "forskel": 2,
      "kreds": "Østjyllands Politi",
      "byer": [
       "Aarhus N",
@@ -214,16 +210,6 @@
      ]
     },
     {
-     "navn": "8381",
-     "antal": 3,
-     "foer": 0,
-     "forskel": 3,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Tilst"
-     ]
-    },
-    {
      "navn": "8462",
      "antal": 3,
      "foer": 0,
@@ -234,12 +220,34 @@
      ]
     },
     {
+     "navn": "8270",
+     "antal": 3,
+     "foer": 2,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Højbjerg",
+      "Viby J"
+     ]
+    },
+    {
      "navn": "8920",
      "antal": 3,
      "foer": 2,
      "forskel": 1,
      "kreds": "Østjyllands Politi",
      "byer": [
+      "Randers NV"
+     ]
+    },
+    {
+     "navn": "8940",
+     "antal": 3,
+     "foer": 2,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Randers SV",
       "Randers NV"
      ]
     },
@@ -267,14 +275,14 @@
      ]
     },
     {
-     "navn": "8270",
-     "antal": 4,
-     "foer": 1,
+     "navn": "8240",
+     "antal": 6,
+     "foer": 3,
      "forskel": 3,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Højbjerg",
-      "Viby J"
+      "Risskov",
+      "Aarhus N"
      ]
     },
     {
@@ -300,16 +308,6 @@
      ]
     },
     {
-     "navn": "8381",
-     "antal": 3,
-     "foer": 0,
-     "forskel": 3,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Tilst"
-     ]
-    },
-    {
      "navn": "8462",
      "antal": 3,
      "foer": 0,
@@ -320,14 +318,34 @@
      ]
     },
     {
-     "navn": "8240",
-     "antal": 6,
-     "foer": 4,
+     "navn": "8200",
+     "antal": 5,
+     "foer": 3,
      "forskel": 2,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Risskov",
-      "Aarhus N"
+      "Aarhus N",
+      "Aarhus"
+     ]
+    },
+    {
+     "navn": "8210",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Aarhus V"
+     ]
+    },
+    {
+     "navn": "8870",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Langå"
      ]
     },
     {
@@ -341,24 +359,14 @@
      ]
     },
     {
-     "navn": "8200",
-     "antal": 4,
-     "foer": 3,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Aarhus N",
-      "Aarhus"
-     ]
-    },
-    {
-     "navn": "8920",
+     "navn": "8270",
      "antal": 3,
      "foer": 2,
      "forskel": 1,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Randers NV"
+      "Højbjerg",
+      "Viby J"
      ]
     }
    ]
