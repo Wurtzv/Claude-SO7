@@ -2261,7 +2261,7 @@
   "praecision": "vej"
  },
  "De Mezas|Aarhus C": {
-  "dato": "2026-11-26",
+  "dato": "2026-12-11",
   "geokilde": "nominatim",
   "lat": 56.149628,
   "lon": 10.213405,
@@ -4309,7 +4309,7 @@
   "praecision": "by"
  },
  "Gl. Frijsensborgvej|Hammel": {
-  "dato": "2026-11-26",
+  "dato": "2026-12-11",
   "geokilde": "nominatim",
   "lat": 56.252613,
   "lon": 9.861056,
@@ -11525,7 +11525,7 @@
   "praecision": "vej"
  },
  "Rønnehaven|Hadsted": {
-  "dato": "2026-11-26",
+  "dato": "2026-12-11",
   "fejl": true
  },
  "Rønnehaven|Hadsten": {
@@ -15917,7 +15917,7 @@
   "fejl": true
  },
  "kommune|Østjyllands Politi|Hadsted": {
-  "dato": "2026-11-26",
+  "dato": "2026-12-11",
   "fejl": true
  },
  "kommune|Østjyllands Politi|Hadsten": "Favrskov",
@@ -20881,6 +20881,7 @@
  "vej|56.1618,10.0993": "Helenelyst",
  "vej|56.1618,10.1025": "Langdalsvej",
  "vej|56.1618,10.1090": "Lykkenshøj",
+ "vej|56.1618,10.1708": "Præstehaven",
  "vej|56.1619,10.1901": "Peter Holms Vej",
  "vej|56.1619,10.2002": "Samsøgade",
  "vej|56.1619,10.2015": "Hjarnøgade",
@@ -20908,6 +20909,8 @@
  "vej|56.1630,10.0954": "Helenelyst",
  "vej|56.1630,10.1763": "Viborgvej",
  "vej|56.1631,10.1597": "Klokkerbakken",
+ "vej|56.1631,10.1651": "Provstebakken",
+ "vej|56.1631,10.1765": "Viborgvej",
  "vej|56.1632,10.1958": "Vestervang",
  "vej|56.1633,10.1691": "Præstevangsvej",
  "vej|56.1634,10.2029": "Samsøgade",
@@ -20919,6 +20922,7 @@
  "vej|56.1635,10.1821": "Fuglesangs Allé",
  "vej|56.1636,10.1090": "Edwin Rahrs Vej",
  "vej|56.1636,10.1629": "Præstevangsvej",
+ "vej|56.1636,10.1708": "Præstevangsvej",
  "vej|56.1637,10.0911": "Edwin Rahrs Vej",
  "vej|56.1637,10.0979": "Edwin Rahrs Vej",
  "vej|56.1637,10.2039": "Sjællandsgade",
@@ -20938,6 +20942,8 @@
  "vej|56.1642,10.2065": "Høegh-Guldbergs Gade",
  "vej|56.1642,10.2098": "Nørrebrogade",
  "vej|56.1644,10.0945": "Edwin Rahrs Vej",
+ "vej|56.1644,10.1674": "Degnebakken",
+ "vej|56.1644,10.1743": "Frydenlunds Allé",
  "vej|56.1645,10.1585": "Klokkerbakken",
  "vej|56.1645,10.1654": "Provstebakken",
  "vej|56.1646,10.1585": "Klokkerbakken",
@@ -20952,6 +20958,7 @@
  "vej|56.1649,10.0888": "Rætebølvej",
  "vej|56.1649,10.1002": "Edwin Rahrs Vej",
  "vej|56.1651,10.1691": "Højkolvej",
+ "vej|56.1651,10.1699": "Viborgvej",
  "vej|56.1652,10.1659": "Provstebakken",
  "vej|56.1652,10.1773": "Vagtelvej",
  "vej|56.1653,10.0888": "Rætebølvej",
@@ -20965,6 +20972,7 @@
  "vej|56.1657,10.1716": "Haslevangsvej",
  "vej|56.1658,10.1563": "Ryhavevej",
  "vej|56.1658,10.1677": "Stejlagervej",
+ "vej|56.1658,10.1731": "Haslevangsvej",
  "vej|56.1659,10.0538": "Østjyske Motorvej",
  "vej|56.1659,10.1657": "Provstebakken",
  "vej|56.1659,10.1725": "Haslevangsvej",
@@ -20979,6 +20987,10 @@
  "vej|56.1661,10.2051": "Bartholins Allé",
  "vej|56.1662,10.0945": "Sintrupvej",
  "vej|56.1662,10.1741": "Frydenlunds Allé",
+ "vej|56.1663,10.1628": "Ryvej",
+ "vej|56.1663,10.1660": "Viborgvej",
+ "vej|56.1663,10.1757": "Spættevej",
+ "vej|56.1663,10.1789": "Fuglebakkevej",
  "vej|56.1664,10.1702": "Bakkehegnet",
  "vej|56.1665,10.1659": "Viborgvej",
  "vej|56.1665,10.1682": "Stejlagervej",
@@ -20988,6 +21000,7 @@
  "vej|56.1667,10.1684": "Stejlagervej",
  "vej|56.1667,10.1798": "Fuglebakkevej",
  "vej|56.1668,10.1607": "Ryhavevej",
+ "vej|56.1668,10.1686": "Stejlagervej",
  "vej|56.1668,10.2145": "Kirkegårdsvej",
  "vej|56.1669,10.2017": "Ole Worms Allé",
  "vej|56.1671,10.1620": "Ryhavevej",
@@ -21003,6 +21016,7 @@
  "vej|56.1674,10.0528": "Østjyske Motorvej",
  "vej|56.1674,10.1960": "Emil Aarestrups Vej",
  "vej|56.1674,10.2074": "Nørrebrogade",
+ "vej|56.1676,10.1718": "Haslevangsvej",
  "vej|56.1678,10.1610": "Kærtoften",
  "vej|56.1678,10.1642": "Østrevej",
  "vej|56.1678,10.1739": "Fuglebakkevej",
@@ -21014,6 +21028,8 @@
  "vej|56.1681,10.0560": "Glamhøjvej",
  "vej|56.1681,10.2088": "Universitetsbyen",
  "vej|56.1681,10.2202": "Langelinieparken",
+ "vej|56.1682,10.1674": "Bakkefaldet",
+ "vej|56.1682,10.1743": "Fuglebakkevej",
  "vej|56.1683,10.1669": "Østrevej",
  "vej|56.1684,10.1635": "Ved Skolen",
  "vej|56.1684,10.1668": "Østrevej",
@@ -21034,6 +21050,7 @@
  "vej|56.1689,10.1694": "Højkolvej",
  "vej|56.1689,10.2129": "Trøjborgvej",
  "vej|56.1690,10.1700": "Minthøjvej",
+ "vej|56.1690,10.1708": "Minthøjvej",
  "vej|56.1690,10.1898": "Finlandsgade",
  "vej|56.1691,10.0515": "Glamhøjvej",
  "vej|56.1691,10.1621": "Viborgvej",
@@ -21046,6 +21063,8 @@
  "vej|56.1692,10.1740": "Musvågevej",
  "vej|56.1694,10.2111": "Sankt Johannes Alle",
  "vej|56.1694,10.2180": "Niels Juels Gade",
+ "vej|56.1695,10.1651": "Solhøjvej",
+ "vej|56.1695,10.1765": "Bogfinkevej",
  "vej|56.1696,10.1680": "Bakkefaldet",
  "vej|56.1696,10.1725": "Fuglebakkevej",
  "vej|56.1697,10.1004": "Sintrupvej",
@@ -21070,6 +21089,7 @@
  "vej|56.1705,10.0572": "Østjyske Motorvej",
  "vej|56.1705,10.1668": "Solhøjvej",
  "vej|56.1705,10.1691": "Solhøjvej",
+ "vej|56.1708,10.1708": "Solhøjvej",
  "vej|56.1708,10.1898": "Finlandsgade",
  "vej|56.1708,10.2168": "Edouard Suensons Gade",
  "vej|56.1710,10.0947": "Anelystvej",
@@ -24798,7 +24818,7 @@
   "fejl": true
  },
  "|Hadsted": {
-  "dato": "2026-11-26",
+  "dato": "2026-12-11",
   "fejl": true
  },
  "|Hadsten": {
