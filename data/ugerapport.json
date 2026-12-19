@@ -1,19 +1,19 @@
 {
- "opdateret": "2026-12-18T18:08:49+00:00",
+ "opdateret": "2026-12-19T12:16:08+00:00",
  "uge": {
-  "fra": "2026-12-12",
-  "til": "2026-12-18",
-  "foer_fra": "2026-12-05",
-  "foer_til": "2026-12-11",
-  "antal": 47,
-  "foer": 56,
+  "fra": "2026-12-13",
+  "til": "2026-12-19",
+  "foer_fra": "2026-12-06",
+  "foer_til": "2026-12-12",
+  "antal": 45,
+  "foer": 53,
   "bydele": {
    "flest": [
     {
      "navn": "Viby J",
-     "antal": 10,
-     "foer": 5,
-     "forskel": 5,
+     "antal": 9,
+     "foer": 6,
+     "forskel": 3,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -21,13 +21,6 @@
      "antal": 5,
      "foer": 2,
      "forskel": 3,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Hasselager",
-     "antal": 4,
-     "foer": 2,
-     "forskel": 2,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -39,6 +32,13 @@
     },
     {
      "navn": "Aarhus C",
+     "antal": 3,
+     "foer": 1,
+     "forskel": 2,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Højbjerg",
      "antal": 3,
      "foer": 1,
      "forskel": 2,
@@ -52,24 +52,17 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Grenaa",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Hammel",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
      "navn": "Aarhus N",
+     "antal": 3,
+     "foer": 5,
+     "forskel": -2,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Hasselager",
      "antal": 2,
-     "foer": 6,
-     "forskel": -4,
+     "foer": 4,
+     "forskel": -2,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -78,14 +71,21 @@
      "foer": 0,
      "forskel": 1,
      "kreds": "Nordjyllands Politi"
+    },
+    {
+     "navn": "Brabrand",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
     }
    ],
    "stigning": [
     {
      "navn": "Viby J",
-     "antal": 10,
-     "foer": 5,
-     "forskel": 5,
+     "antal": 9,
+     "foer": 6,
+     "forskel": 3,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -103,13 +103,6 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Hasselager",
-     "antal": 4,
-     "foer": 2,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
      "navn": "Aarhus C",
      "antal": 3,
      "foer": 1,
@@ -117,23 +110,28 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Grenaa",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Hammel",
-     "antal": 2,
+     "navn": "Højbjerg",
+     "antal": 3,
      "foer": 1,
-     "forskel": 1,
+     "forskel": 2,
      "kreds": "Østjyllands Politi"
     }
    ]
   },
   "postnumre": {
    "flest": [
+    {
+     "navn": "8270",
+     "antal": 6,
+     "foer": 2,
+     "forskel": 4,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Højbjerg",
+      "Viby J",
+      "Aarhus C"
+     ]
+    },
     {
      "navn": "8220",
      "antal": 6,
@@ -146,18 +144,6 @@
      ]
     },
     {
-     "navn": "8270",
-     "antal": 5,
-     "foer": 2,
-     "forskel": 3,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Højbjerg",
-      "Viby J",
-      "Aarhus C"
-     ]
-    },
-    {
      "navn": "8381",
      "antal": 5,
      "foer": 2,
@@ -165,16 +151,6 @@
      "kreds": "Østjyllands Politi",
      "byer": [
       "Tilst"
-     ]
-    },
-    {
-     "navn": "8361",
-     "antal": 4,
-     "foer": 2,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Hasselager"
      ]
     },
     {
@@ -200,13 +176,14 @@
      ]
     },
     {
-     "navn": "8500",
+     "navn": "8900",
      "antal": 2,
      "foer": 0,
      "forskel": 2,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Grenaa"
+      "Randers SV",
+      "Randers C"
      ]
     },
     {
@@ -220,33 +197,45 @@
      ]
     },
     {
-     "navn": "8450",
+     "navn": "8200",
      "antal": 2,
-     "foer": 1,
-     "forskel": 1,
+     "foer": 3,
+     "forskel": -1,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Hammel"
+      "Aarhus N"
      ]
     },
     {
-     "navn": "8900",
+     "navn": "9000",
      "antal": 2,
-     "foer": 2,
-     "forskel": 0,
+     "foer": 3,
+     "forskel": -1,
+     "kreds": "Nordjyllands Politi",
+     "byer": [
+      "Aalborg SØ",
+      "Aalborg",
+      "Aalborg SV"
+     ]
+    },
+    {
+     "navn": "8210",
+     "antal": 2,
+     "foer": 4,
+     "forskel": -2,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Randers C",
-      "Randers SV"
+      "Aarhus V",
+      "Åbyhøj"
      ]
     }
    ],
    "stigning": [
     {
      "navn": "8270",
-     "antal": 5,
+     "antal": 6,
      "foer": 2,
-     "forskel": 3,
+     "forskel": 4,
      "kreds": "Østjyllands Politi",
      "byer": [
       "Højbjerg",
@@ -287,23 +276,14 @@
      ]
     },
     {
-     "navn": "8361",
-     "antal": 4,
-     "foer": 2,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Hasselager"
-     ]
-    },
-    {
-     "navn": "8500",
+     "navn": "8900",
      "antal": 2,
      "foer": 0,
      "forskel": 2,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Grenaa"
+      "Randers SV",
+      "Randers C"
      ]
     },
     {
@@ -314,16 +294,6 @@
      "kreds": "Østjyllands Politi",
      "byer": [
       "Aarhus C"
-     ]
-    },
-    {
-     "navn": "8450",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Hammel"
      ]
     }
    ]
@@ -352,20 +322,6 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Torshøjvænget, Hasselager",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Bavnebakken, Hasselager",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
      "navn": "Søhøjen, Tilst",
      "antal": 2,
      "foer": 1,
@@ -377,6 +333,13 @@
      "antal": 2,
      "foer": 4,
      "forskel": -2,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Albert Naurs Vej, Højbjerg",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -395,6 +358,13 @@
     },
     {
      "navn": "Bækvejen, Randers SV",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Dalgas Avenue, Aarhus C",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
@@ -421,20 +391,6 @@
      "antal": 2,
      "foer": 0,
      "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Torshøjvænget, Hasselager",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Bavnebakken, Hasselager",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
      "kreds": "Østjyllands Politi"
     },
     {
