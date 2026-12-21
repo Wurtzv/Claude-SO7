@@ -1,33 +1,26 @@
 {
- "opdateret": "2026-12-20T17:48:01+00:00",
+ "opdateret": "2026-12-21T15:31:05+00:00",
  "uge": {
-  "fra": "2026-12-14",
-  "til": "2026-12-20",
-  "foer_fra": "2026-12-07",
-  "foer_til": "2026-12-13",
-  "antal": 47,
-  "foer": 43,
+  "fra": "2026-12-15",
+  "til": "2026-12-21",
+  "foer_fra": "2026-12-08",
+  "foer_til": "2026-12-14",
+  "antal": 44,
+  "foer": 39,
   "bydele": {
    "flest": [
     {
      "navn": "Viby J",
-     "antal": 9,
+     "antal": 8,
      "foer": 3,
-     "forskel": 6,
+     "forskel": 5,
      "kreds": "Østjyllands Politi"
     },
     {
      "navn": "Tilst",
-     "antal": 5,
-     "foer": 2,
-     "forskel": 3,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Aarhus N",
      "antal": 4,
-     "foer": 4,
-     "forskel": 0,
+     "foer": 3,
+     "forskel": 1,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -52,10 +45,10 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Randers SV",
+     "navn": "Aarhus N",
      "antal": 3,
-     "foer": 3,
-     "forskel": 0,
+     "foer": 5,
+     "forskel": -2,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -66,10 +59,17 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Hasselager",
+     "navn": "Solbjerg",
      "antal": 2,
-     "foer": 4,
-     "forskel": -2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Randers SV",
+     "antal": 2,
+     "foer": 2,
+     "forskel": 0,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -83,16 +83,9 @@
    "stigning": [
     {
      "navn": "Viby J",
-     "antal": 9,
+     "antal": 8,
      "foer": 3,
-     "forskel": 6,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Tilst",
-     "antal": 5,
-     "foer": 2,
-     "forskel": 3,
+     "forskel": 5,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -121,6 +114,20 @@
      "antal": 2,
      "foer": 0,
      "forskel": 2,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Solbjerg",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Tilst",
+     "antal": 4,
+     "foer": 3,
+     "forskel": 1,
      "kreds": "Østjyllands Politi"
     }
    ]
@@ -140,9 +147,9 @@
     },
     {
      "navn": "8270",
-     "antal": 6,
-     "foer": 1,
-     "forskel": 5,
+     "antal": 5,
+     "foer": 2,
+     "forskel": 3,
      "kreds": "Østjyllands Politi",
      "byer": [
       "Højbjerg",
@@ -152,9 +159,9 @@
     },
     {
      "navn": "8381",
-     "antal": 5,
-     "foer": 2,
-     "forskel": 3,
+     "antal": 4,
+     "foer": 3,
+     "forskel": 1,
      "kreds": "Østjyllands Politi",
      "byer": [
       "Tilst"
@@ -193,14 +200,13 @@
      ]
     },
     {
-     "navn": "8940",
-     "antal": 3,
-     "foer": 2,
-     "forskel": 1,
+     "navn": "8355",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Randers SV",
-      "Randers NV"
+      "Solbjerg"
      ]
     },
     {
@@ -214,6 +220,17 @@
      ]
     },
     {
+     "navn": "8940",
+     "antal": 2,
+     "foer": 2,
+     "forskel": 0,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Randers SV",
+      "Randers NV"
+     ]
+    },
+    {
      "navn": "9000",
      "antal": 2,
      "foer": 3,
@@ -223,17 +240,6 @@
       "Aalborg SØ",
       "Aalborg",
       "Aalborg SV"
-     ]
-    },
-    {
-     "navn": "8210",
-     "antal": 2,
-     "foer": 4,
-     "forskel": -2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Aarhus V",
-      "Åbyhøj"
      ]
     }
    ],
@@ -251,24 +257,14 @@
     },
     {
      "navn": "8270",
-     "antal": 6,
-     "foer": 1,
-     "forskel": 5,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Højbjerg",
-      "Viby J",
-      "Aarhus C"
-     ]
-    },
-    {
-     "navn": "8381",
      "antal": 5,
      "foer": 2,
      "forskel": 3,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Tilst"
+      "Højbjerg",
+      "Viby J",
+      "Aarhus C"
      ]
     },
     {
@@ -294,6 +290,26 @@
      ]
     },
     {
+     "navn": "8355",
+     "antal": 2,
+     "foer": 0,
+     "forskel": 2,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Solbjerg"
+     ]
+    },
+    {
+     "navn": "8381",
+     "antal": 4,
+     "foer": 3,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Tilst"
+     ]
+    },
+    {
      "navn": "8200",
      "antal": 3,
      "foer": 2,
@@ -301,17 +317,6 @@
      "kreds": "Østjyllands Politi",
      "byer": [
       "Aarhus N"
-     ]
-    },
-    {
-     "navn": "8940",
-     "antal": 3,
-     "foer": 2,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Randers SV",
-      "Randers NV"
      ]
     },
     {
@@ -337,13 +342,6 @@
     },
     {
      "navn": "Græsvangen, Tilst",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Rosenvangs Allé, Viby J",
      "antal": 2,
      "foer": 0,
      "forskel": 2,
@@ -378,6 +376,13 @@
      "kreds": "Østjyllands Politi"
     },
     {
+     "navn": "Bedervej, Mårslet",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
+    },
+    {
      "navn": "Birkegade, Aarhus N",
      "antal": 1,
      "foer": 0,
@@ -392,7 +397,7 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Bækvejen, Randers SV",
+     "navn": "Dalgas Avenue, Aarhus C",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
@@ -409,13 +414,6 @@
     },
     {
      "navn": "Græsvangen, Tilst",
-     "antal": 2,
-     "foer": 0,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Rosenvangs Allé, Viby J",
      "antal": 2,
      "foer": 0,
      "forskel": 2,
