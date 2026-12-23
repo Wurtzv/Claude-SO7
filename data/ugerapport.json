@@ -1,21 +1,14 @@
 {
- "opdateret": "2026-12-22T22:00:26+00:00",
+ "opdateret": "2026-12-23T14:08:32+00:00",
  "uge": {
-  "fra": "2026-12-16",
-  "til": "2026-12-22",
-  "foer_fra": "2026-12-09",
-  "foer_til": "2026-12-15",
+  "fra": "2026-12-17",
+  "til": "2026-12-23",
+  "foer_fra": "2026-12-10",
+  "foer_til": "2026-12-16",
   "antal": 40,
-  "foer": 39,
+  "foer": 36,
   "bydele": {
    "flest": [
-    {
-     "navn": "Viby J",
-     "antal": 6,
-     "foer": 5,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
     {
      "navn": "Højbjerg",
      "antal": 5,
@@ -24,10 +17,24 @@
      "kreds": "Østjyllands Politi"
     },
     {
+     "navn": "Risskov",
+     "antal": 4,
+     "foer": 0,
+     "forskel": 4,
+     "kreds": "Østjyllands Politi"
+    },
+    {
      "navn": "Tilst",
      "antal": 4,
-     "foer": 3,
-     "forskel": 1,
+     "foer": 1,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Viby J",
+     "antal": 4,
+     "foer": 7,
+     "forskel": -3,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -61,19 +68,12 @@
     {
      "navn": "Aarhus N",
      "antal": 2,
-     "foer": 4,
-     "forskel": -2,
+     "foer": 3,
+     "forskel": -1,
      "kreds": "Østjyllands Politi"
     },
     {
      "navn": "Brabrand",
-     "antal": 1,
-     "foer": 0,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Ebeltoft",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
@@ -89,6 +89,20 @@
      "kreds": "Østjyllands Politi"
     },
     {
+     "navn": "Risskov",
+     "antal": 4,
+     "foer": 0,
+     "forskel": 4,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Tilst",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi"
+    },
+    {
      "navn": "Randers C",
      "antal": 2,
      "foer": 0,
@@ -100,20 +114,6 @@
      "antal": 2,
      "foer": 0,
      "forskel": 2,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Viby J",
-     "antal": 6,
-     "foer": 5,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Tilst",
-     "antal": 4,
-     "foer": 3,
-     "forskel": 1,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -135,17 +135,6 @@
   "postnumre": {
    "flest": [
     {
-     "navn": "8220",
-     "antal": 6,
-     "foer": 1,
-     "forskel": 5,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Viby J",
-      "Brabrand"
-     ]
-    },
-    {
      "navn": "8270",
      "antal": 6,
      "foer": 3,
@@ -158,13 +147,35 @@
      ]
     },
     {
+     "navn": "8240",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Risskov",
+      "Aarhus N"
+     ]
+    },
+    {
      "navn": "8381",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Tilst"
+     ]
+    },
+    {
+     "navn": "8220",
      "antal": 4,
      "foer": 3,
      "forskel": 1,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Tilst"
+      "Viby J",
+      "Brabrand"
      ]
     },
     {
@@ -210,17 +221,6 @@
      ]
     },
     {
-     "navn": "8210",
-     "antal": 2,
-     "foer": 4,
-     "forskel": -2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Aarhus V",
-      "Åbyhøj"
-     ]
-    },
-    {
      "navn": "8300",
      "antal": 1,
      "foer": 0,
@@ -243,17 +243,6 @@
    ],
    "stigning": [
     {
-     "navn": "8220",
-     "antal": 6,
-     "foer": 1,
-     "forskel": 5,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Viby J",
-      "Brabrand"
-     ]
-    },
-    {
      "navn": "8270",
      "antal": 6,
      "foer": 3,
@@ -263,6 +252,27 @@
       "Højbjerg",
       "Viby J",
       "Aarhus C"
+     ]
+    },
+    {
+     "navn": "8240",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Risskov",
+      "Aarhus N"
+     ]
+    },
+    {
+     "navn": "8381",
+     "antal": 4,
+     "foer": 1,
+     "forskel": 3,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Tilst"
      ]
     },
     {
@@ -287,13 +297,14 @@
      ]
     },
     {
-     "navn": "8381",
+     "navn": "8220",
      "antal": 4,
      "foer": 3,
      "forskel": 1,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Tilst"
+      "Viby J",
+      "Brabrand"
      ]
     },
     {
@@ -333,17 +344,10 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Klokkeblomstvej, Viby J",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
      "navn": "Søhøjen, Tilst",
      "antal": 2,
-     "foer": 1,
-     "forskel": 1,
+     "foer": 0,
+     "forskel": 2,
      "kreds": "Østjyllands Politi"
     },
     {
@@ -380,6 +384,13 @@
      "foer": 0,
      "forskel": 1,
      "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Enemærket, Risskov",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
     }
    ],
    "stigning": [
@@ -405,17 +416,10 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Klokkeblomstvej, Viby J",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
      "navn": "Søhøjen, Tilst",
      "antal": 2,
-     "foer": 1,
-     "forskel": 1,
+     "foer": 0,
+     "forskel": 2,
      "kreds": "Østjyllands Politi"
     }
    ]
