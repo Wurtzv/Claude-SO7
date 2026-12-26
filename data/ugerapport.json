@@ -1,21 +1,14 @@
 {
- "opdateret": "2026-12-25T21:59:22+00:00",
+ "opdateret": "2026-12-26T13:14:56+00:00",
  "uge": {
-  "fra": "2026-12-18",
-  "til": "2026-12-24",
-  "foer_fra": "2026-12-11",
-  "foer_til": "2026-12-17",
-  "antal": 34,
-  "foer": 42,
+  "fra": "2026-12-20",
+  "til": "2026-12-26",
+  "foer_fra": "2026-12-13",
+  "foer_til": "2026-12-19",
+  "antal": 23,
+  "foer": 45,
   "bydele": {
    "flest": [
-    {
-     "navn": "Højbjerg",
-     "antal": 6,
-     "foer": 1,
-     "forskel": 5,
-     "kreds": "Østjyllands Politi"
-    },
     {
      "navn": "Risskov",
      "antal": 5,
@@ -24,25 +17,18 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Viby J",
-     "antal": 4,
-     "foer": 7,
-     "forskel": -3,
+     "navn": "Højbjerg",
+     "antal": 5,
+     "foer": 3,
+     "forskel": 2,
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Aarhus C",
-     "antal": 2,
-     "foer": 1,
+     "navn": "Aalborg",
+     "antal": 1,
+     "foer": 0,
      "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Aarhus N",
-     "antal": 2,
-     "foer": 2,
-     "forskel": 0,
-     "kreds": "Østjyllands Politi"
+     "kreds": "Nordjyllands Politi"
     },
     {
      "navn": "Ebeltoft",
@@ -59,13 +45,6 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Langå",
-     "antal": 1,
-     "foer": 0,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
-    {
      "navn": "Mårslet",
      "antal": 1,
      "foer": 0,
@@ -73,21 +52,35 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Nørresundby",
+     "navn": "Støvring",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
      "kreds": "Nordjyllands Politi"
+    },
+    {
+     "navn": "Tranbjerg J",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Trige",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Ørsted",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
     }
    ],
    "stigning": [
-    {
-     "navn": "Højbjerg",
-     "antal": 6,
-     "foer": 1,
-     "forskel": 5,
-     "kreds": "Østjyllands Politi"
-    },
     {
      "navn": "Risskov",
      "antal": 5,
@@ -96,28 +89,16 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Aarhus C",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
+     "navn": "Højbjerg",
+     "antal": 5,
+     "foer": 3,
+     "forskel": 2,
      "kreds": "Østjyllands Politi"
     }
    ]
   },
   "postnumre": {
    "flest": [
-    {
-     "navn": "8270",
-     "antal": 6,
-     "foer": 4,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Højbjerg",
-      "Viby J",
-      "Aarhus C"
-     ]
-    },
     {
      "navn": "8240",
      "antal": 5,
@@ -130,45 +111,15 @@
      ]
     },
     {
-     "navn": "8220",
-     "antal": 3,
-     "foer": 4,
-     "forskel": -1,
+     "navn": "8270",
+     "antal": 4,
+     "foer": 6,
+     "forskel": -2,
      "kreds": "Østjyllands Politi",
      "byer": [
+      "Højbjerg",
       "Viby J",
-      "Brabrand"
-     ]
-    },
-    {
-     "navn": "8200",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Aarhus N"
-     ]
-    },
-    {
-     "navn": "8900",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Randers C",
-      "Randers SV"
-     ]
-    },
-    {
-     "navn": "8300",
-     "antal": 1,
-     "foer": 0,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Odder"
+      "Aarhus C"
      ]
     },
     {
@@ -202,13 +153,54 @@
      ]
     },
     {
-     "navn": "8870",
+     "navn": "8520",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
      "kreds": "Østjyllands Politi",
      "byer": [
-      "Langå"
+      "Trige"
+     ]
+    },
+    {
+     "navn": "8950",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Ørsted"
+     ]
+    },
+    {
+     "navn": "8990",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Fårup"
+     ]
+    },
+    {
+     "navn": "9530",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Nordjyllands Politi",
+     "byer": [
+      "Støvring"
+     ]
+    },
+    {
+     "navn": "8260",
+     "antal": 1,
+     "foer": 1,
+     "forskel": 0,
+     "kreds": "Østjyllands Politi",
+     "byer": [
+      "Højbjerg",
+      "Viby J"
      ]
     }
    ],
@@ -223,58 +215,11 @@
       "Risskov",
       "Aarhus N"
      ]
-    },
-    {
-     "navn": "8270",
-     "antal": 6,
-     "foer": 4,
-     "forskel": 2,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Højbjerg",
-      "Viby J",
-      "Aarhus C"
-     ]
-    },
-    {
-     "navn": "8200",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Aarhus N"
-     ]
-    },
-    {
-     "navn": "8900",
-     "antal": 2,
-     "foer": 1,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi",
-     "byer": [
-      "Randers C",
-      "Randers SV"
-     ]
     }
    ]
   },
   "veje": {
    "flest": [
-    {
-     "navn": "Råhøjparken, Viby J",
-     "antal": 3,
-     "foer": 0,
-     "forskel": 3,
-     "kreds": "Østjyllands Politi"
-    },
-    {
-     "navn": "Albert Naurs Vej, Højbjerg",
-     "antal": 1,
-     "foer": 0,
-     "forskel": 1,
-     "kreds": "Østjyllands Politi"
-    },
     {
      "navn": "Bedervej, Mårslet",
      "antal": 1,
@@ -304,7 +249,7 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Dalgas Avenue, Aarhus C",
+     "navn": "Elstedhøj, Trige",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
@@ -318,6 +263,13 @@
      "kreds": "Østjyllands Politi"
     },
     {
+     "navn": "Engdalen, Grenaa",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
+    },
+    {
      "navn": "Fårupvej, Fårup",
      "antal": 1,
      "foer": 0,
@@ -325,22 +277,21 @@
      "kreds": "Østjyllands Politi"
     },
     {
-     "navn": "Grundtvigsvej, Viby J",
+     "navn": "Havnevej, Ebeltoft",
+     "antal": 1,
+     "foer": 0,
+     "forskel": 1,
+     "kreds": "Østjyllands Politi"
+    },
+    {
+     "navn": "Kærgårdsvej, Solbjerg",
      "antal": 1,
      "foer": 0,
      "forskel": 1,
      "kreds": "Østjyllands Politi"
     }
    ],
-   "stigning": [
-    {
-     "navn": "Råhøjparken, Viby J",
-     "antal": 3,
-     "foer": 0,
-     "forskel": 3,
-     "kreds": "Østjyllands Politi"
-    }
-   ]
+   "stigning": []
   }
  },
  "kredse": [
